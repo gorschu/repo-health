@@ -43,7 +43,7 @@ jobs:
         run: echo 'Documentation-only PR; tests and release builds are not needed.' >> "$GITHUB_STEP_SUMMARY"
       - name: Install tools from .mise.toml
         if: github.event_name != 'pull_request' || steps.changes.outputs.build != 'false'
-        uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c # v5.2.6
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
       - name: Run formatting, lint and native Go tests
         if: github.event_name != 'pull_request' || steps.changes.outputs.build != 'false'
         run: task check
@@ -67,7 +67,7 @@ jobs:
           persist-credentials: false
       - name: Install tools from .mise.toml
         id: tools
-        uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c # v5.2.6
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
           cache: false
       - name: Publish with GoReleaser
