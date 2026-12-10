@@ -1,6 +1,6 @@
 [tools]
-go = "1.27.3"
-task = "3.54.0"
-goreleaser = "2.20.0"
-mani = "0.32.1"
-jactionlint = "2.4.0"
+go = "1.27.5"
+task = "3.55.0"
+goreleaser = "2.20.6"
+mani = "0.35.1"
+jactionlint = "2.7.1"
